@@ -1,0 +1,7 @@
+# Live Captions UI — dependências
+# Instale com: pip install -r requirements.txt
+
+PyQt6>=6.6.0
+sounddevice>=0.4.6
+numpy>=1.26.0
+requests>=2.31.0
